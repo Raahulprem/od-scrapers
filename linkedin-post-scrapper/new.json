@@ -1,0 +1,1312 @@
+[
+    {
+        "post_url": "https://www.linkedin.com/posts/kyle-poyar_ai-genai-pricing-activity-7303397152880291841-qUwM?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpDsDQBWsuJRUHi8Hi0wD7UXBPTdob-8e8",
+        "comments": [
+            {
+                "name": "Amy Volas",
+                "profile_url": "https://www.linkedin.com/in/amyvolas",
+                "comment": "This reminds me of being a kid at the arcade. The closer I got to running out of credits, the more desperate my choices became, and the more foolishly I spent because I was operating from scarcity, Kyle.\n\nI\u2019d hoard, hesitate, or make rash decisions, none of which led to a better experience. The same thing happens when companies roll out rigid usage-based pricing. If customers feel like they\u2019re playing \"when will I run out?\" instead of focusing on value, that\u2019s a problem.\n\nThe real question isn\u2019t how to charge but what behaviors we are incentivizing.\nIf the goal is sustainable growth, the model has to make sense across different use cases. A one-size-fits-all approach doesn\u2019t cut it when AI usage varies wildly between segments. Some users need predictability, others need the freedom to scale.\n\nThat\u2019s why I love your idea of annual usage (with add-on options). It gives customers breathing room to find their steady state instead of panic-spending early or feeling penalized for success. Instead of forcing users into a scarcity mindset, it lets them engage at their natural pace.\n\nThe best pricing models don\u2019t just drive revenue. They drive the right behavior. Get that wrong and customers start playing defense instead of leaning in."
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "Amy Volas Scarcity-driven decision-making rarely leads to long-term loyalty."
+            },
+            {
+                "name": "Yaakov Carno",
+                "profile_url": "https://www.linkedin.com/in/yaakov-carno",
+                "comment": "That hook is too good \ud83e\udd23 On a serious note, it's crazy how the best companies are all in the same boat of just trying to figure out what to do and how not to completely mess up their pricing models"
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "Yaakov Carno Absolutely. Even the best-run companies are guessing\u2014just with better data and tighter feedback loops."
+            },
+            {
+                "name": "Jonathan M. Gregory",
+                "profile_url": "https://www.linkedin.com/in/jonathanmgregory",
+                "comment": "Yearly usage limits is a great idea. I canceled my Lovable subscription because I wanted to build something and ran into usage limits on the first day but didn\u2019t want to commit to a higher tier subscription long-term. Waiting a full month to continue building was a horrible user experience."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "\ud83e\udd26\u200d\u2642\ufe0f"
+            },
+            {
+                "name": "Jeff Gapinski",
+                "profile_url": "https://www.linkedin.com/in/jeffrey-gapinski",
+                "comment": "Kyle Poyar , feels like the 90s dial-up days all over again, counting those precious minutes. "
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "The 90s are BACK"
+            },
+            {
+                "name": "Yelena Liman",
+                "profile_url": "https://www.linkedin.com/in/yelenaliman",
+                "comment": "The best usage-based models don\u2019t just charge for usage, they guide users toward spending more. Look at AWS, they nailed it! Complicated? Sure. But it never feels like a tax on growth as, it just makes sense. so pricing shouldn't just be about revenue, rather about behavior design. If users fear running out, they\u2019ll self-limit usage. If they see a direct return, they\u2019ll use more and spend more. That\u2019s why the best models don\u2019t just track revenue per user. They track engagement per dollar spent."
+            },
+            {
+                "name": "Justin Etkin",
+                "profile_url": "https://www.linkedin.com/in/justintropic",
+                "comment": "Yep this feels like a logical extension of the outcome \u2014> usage paradigm you predicted.\n\nI think the biggest opportunity here to improve upon the traditional usage models is transparency and predictability.\n\nSo many usage models today where you need a phd to unwind where usage actually came from. Obviously good for suppliers, but very painful for buyers.\n\nThe more outcome oriented the pricing model is, presumably the harder it\u2019ll be to predict. Better outcomes can come from increases in inputs but also improvements in performance. Theoretically if there\u2019s a clear value case to those outcomes, buyers shouldn\u2019t be too fussed, but procurement and FP&A teams won\u2019t love unexpected spend relative to forecasts"
+            },
+            {
+                "name": "Luke Paetzold",
+                "profile_url": "https://www.linkedin.com/in/lukepaetzold",
+                "comment": "Can see why the company would love it. As a consumer absolutely hate it. Gives me Cingular rollover minutes vibes and think most customers for the mass adoption product (e.g., $20 plus, not the enterprise users who need complex use cases) will hate it. Could totally just be me but I feel like consumers psychologically like the feeling of you pay and then use. Having to feel restricted or like you\u2019re rationing use as a recurring revenue paying customer candidly sucks\u2026 I get that it already exists for enterprises with usage limits and seat constraints etc\u2026 and I suspect this is where the market will probably go ultimately\u2026 But I don\u2019t think it\u2019s going to be loved by the every day user or creator"
+            },
+            {
+                "name": "Steven Forth",
+                "profile_url": "https://www.linkedin.com/in/stevenforth",
+                "comment": "I have noticed some inconsistent service at Perplexity for it Deep Research service. It often hangs and either does not run or provides only a partial answer and needs to be refreshed or prompted to continue. These are not happening at low usage times. I suspect that Perplexity's infrastructure is falling behind. I have no problem paying more or buying credits to get an improved service. Box did a very good job using credits to price its initial introduction of AI."
+            },
+            {
+                "name": "RBM Software",
+                "profile_url": "https://www.linkedin.com/company/rbmsoftware/posts",
+                "comment": "Shifting from access-based to outcome-based pricing feels like the right move, especially as AI becomes more embedded in workflows. Curious to see how companies refine this model over time!"
+            },
+            {
+                "name": "Warren Sadler \ud83e\udde1",
+                "profile_url": "https://www.linkedin.com/in/warren-sadler-therify",
+                "comment": "We are taking a stab at this with Therify. We've seen just how difficult ROI in the benefits space with more standard SaaS PEPM models. It almost feels punitive when utilization is low. I love seeing the shift to a more outcomes and experiential based pricing model.\n\nI'd be curious to hear your thoughts on how this approach might be applied to different verticals outside of AI?"
+            },
+            {
+                "name": "Adam Farren",
+                "profile_url": "https://www.linkedin.com/in/adamfarren",
+                "comment": "7\ufe0f\u20e3 conceptually, with Agents credits should explicitly allow the customer to \u201cbuy work\u201d from your software, and that\u2019s the filter to apply to step 1\ufe0f\u20e3 and 2\ufe0f\u20e3 on this helpful list of tactics.\n\nSaid another way, as a customer the paradigm shift comes when AI can do work for me. Instead of or in addition to to the SaaS platform that helps me do my job, I pay for agents to do the job for me. Credits are a simple and powerful way to capture this new paradigm."
+            },
+            {
+                "name": "Jonathan Boarman",
+                "profile_url": "https://www.linkedin.com/in/jonathan-boarman",
+                "comment": "I\u2019m definitely getting a 90s flashback as well Kyle Poyar from the idea of buying \u201cAI credits\u201d like they could vanish any minute. If there\u2019s one principle that still rings true, it\u2019s that good pricing aligns cost with tangible results.\n\nAs Peter Drucker famously said, \u201cWhat gets measured gets managed\u201d (Source: The Essential Drucker), so I\u2019m all for usage metrics that reflect real value rather than a paywall at every click. For private equity investors eyeing AI ventures, usage-based pricing can drive margins\u2014if it\u2019s transparent and keeps customers engaged.\n\nThe key is to ensure people feel empowered, not nickel-and-dimed, so we all stay focused on building better outcomes.  With the low cost, open source models that are being made available now, at least there is a good argument that the power of AI will remain a distributed resource that we can all benefit from."
+            },
+            {
+                "name": "Marcos Rivera",
+                "profile_url": "https://www.linkedin.com/in/marcoslrivera",
+                "comment": "Effective pricing helps users understand \n\n\u2705 What they pay for?\n\u2705 Why it\u2019s worth it?\n\nMake your hybrid pricing work by,\n\n\u2192 Pricing Transparency\n\u21b3 Make spend visible to users.\n\n\u2192 Annual Limits:\n\u21b3 Provide better predictability\n\n\u2192 Primary Metrics\n\u21b3 Charge for successful, recurring actions\n\n\u2192 Outputs > Inputs\n\u21b3 Charge when value is delivered, not when trying features.\n\nGreat insights,"
+            },
+            {
+                "name": "Scott Woody",
+                "profile_url": "https://www.linkedin.com/in/scott-woody-21677121",
+                "comment": "The other nice thing about annual commits is that it gives the sales team a really big negotiating lever in the under-spend case - you can rollover credits or pro-rate the rollover. Monthly expiring credits make this a lot harder.\n\nThe downside of annual credit buys for infra companies is that CoGS is almost always a function of peak throughput, so hoarding and rapid spending can really mess with your margin. Most infra companies balance the two by doing quarterly, annual, or partial monthly roll-over."
+            },
+            {
+                "name": "Sam Lee",
+                "profile_url": "https://www.linkedin.com/in/samwise",
+                "comment": "Scott Woody's point number four will be super hard for most SaaS companies to adopt because of the revenue implication. It could potentially be more advantageous for customers, especially those with annual seasonality - an annual commitment can help them estimate and forecast on an annual basis and not worry about monthly or quarterly spikes. The downside is that if a customer screws up their estimate, especially if they over-commit, it automatically becomes a much larger amount, and the issue can fester for months, leading to a very uncomfortable conversation at renewal that can lead to steep concessions."
+            },
+            {
+                "name": "Adam Howatson",
+                "profile_url": "https://www.linkedin.com/in/adamhowatson",
+                "comment": "Usage-based pricing, when done right, aligns cost with value and drives sustainable growth. The challenge is avoiding the pitfalls\u2014uncertainty, fear of overages, and a poor user experience. Transparency and outcome-based pricing are key examples of making this model work without alienating users. Excited to see how AI companies navigate this shift."
+            },
+            {
+                "name": "Rashmi Kabra",
+                "profile_url": "https://www.linkedin.com/in/rashmikabra",
+                "comment": "Agree on lack of predictability and this can be a deterrent. While AI agents have the ability to disrupt SaaS, it is very difficult to figure out the cost as pricing is usage dependent on multiple things like tokens and API calls and difficult to assume and build a model. Maybe that is the reason 11x does not have a pricing page on its website."
+            },
+            {
+                "name": "Tjitte Joosten",
+                "profile_url": "https://www.linkedin.com/in/tjittejoosten",
+                "comment": "Hybrid pricing will definitely enable (most) SaaS and AI companies to maximise ACV. Especially with annual contract values above 1K.\n\nThat said, I'm not sure whether usage-based will be a great idea for B2C Kyle Poyar. Consumers are generally not as sophisticated buyers as a procurement department, nor do consumers have the same bank accounts as corporations do. If you implement usage-based in B2C, I'd highly recommend providing initial tokens/credits every month that you can top up.\n\nI put out a newsletter last Friday about Hybrid pricing, might be relevant for those wanting to dig deeper."
+            },
+            {
+                "name": "Stratton Cherouny",
+                "profile_url": "https://www.linkedin.com/in/strattonc",
+                "comment": "I'd rather pay a \"leave me alone\" price than deal with credits. They're annoying AF, for all the reasons this person stated. "
+            },
+            {
+                "name": "Juliana Chyzhova",
+                "profile_url": "https://www.linkedin.com/in/julianachyzhova",
+                "comment": "As a marketer, I love it. As a consumer, I hate it \ud83d\ude05\n\nThat\u2019s why it makes sense to differentiate the offering for different audiences.\n\nHaving a credit limit suddenly dawn on me makes me anxious. And when I have unused credits, it messes with my perception of value."
+            },
+            {
+                "name": "Bastiaan de Goei",
+                "profile_url": "https://www.linkedin.com/in/appliedartificialintelligence",
+                "comment": "Great insights! And with https://www.withorb.com/simulations it is easier than ever to iterate and check (individual) customer impact and revenue impact of different usage metrics, pricing, and packages."
+            },
+            {
+                "name": "Daniel Musialek",
+                "profile_url": "https://www.linkedin.com/in/daniel-musialek",
+                "comment": "Usage limits can be tricky. It's all about making sure users feel in control, not stressed about running out. How do you see transparency helping users in this setup?"
+            },
+            {
+                "name": "Kyle Brodeur",
+                "profile_url": "https://www.linkedin.com/in/kylebrodeur",
+                "comment": "Let\u2019s embrace this as a feature. Can usage limits help us become more deliberate in our AI use? Like old school text and minutes limits. Unlimited power may lead you to using the tools when a simple search would suffice."
+            },
+            {
+                "name": "Jacob Zangel",
+                "profile_url": "https://www.linkedin.com/in/jacobzangel",
+                "comment": "If we are being honest that's where we are heading and we won't be able to stop it because it's fair. I don't think that this is the best for us heavy users though because I believe that there are A LOT of $20/per month users that aren't \"spending\" $20 worth of tokens."
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "The worst outcome? Users get stuck in analysis paralysis. Kyle Poyar\n\n\u201cShould I use AI now or save credits?\u201d \u2192 Bad UX.\n\u201cHow much will this cost me?\u201d \u2192 If unclear, users churn.\n\nReminds me of Twilio\u2019s early days\u2014flexible but predictable pricing won them developer trust."
+            },
+            {
+                "name": "Akshay Sharma",
+                "profile_url": "https://www.linkedin.com/in/akshaysh",
+                "comment": "Kyle Poyar history repeats itself .. and it seems pricing for stuff is no different :-) \n\n@sam altmans\u2019s idea isn\u2019t new \u2014 but if they can pull it off, it will build the path that a thousand startups can follow (and successfully scale businesses that tie costs to value while overcoming the cost/revenue unpredictability challenge that comes with usage based pricing).\n\nExciting times ahead !"
+            },
+            {
+                "name": "Dale Hopkinson",
+                "profile_url": "https://www.linkedin.com/in/dalehop",
+                "comment": "Big throwback! Charging for access is lazy. I've introduced a few usage-based pricing offers. The comfort from buyers comes when they know what pushes them to buy more and minimizes surprises."
+            },
+            {
+                "name": "Tony Sternberg",
+                "profile_url": "https://www.linkedin.com/in/tonysternberg",
+                "comment": "Good list. If you're going to take the AI pricing route, 3 & 5 are non negotiables. Lack of predictability can be a big deterrent for me"
+            },
+            {
+                "name": "maximus greenwald",
+                "profile_url": "https://www.linkedin.com/in/max-greenwald",
+                "comment": "Usage limits are a double-edged sword\u2014done right, they drive revenue efficiency, done wrong, they create friction that kills adoption. The best AI companies won\u2019t just meter usage; they\u2019ll align pricing with delivered value. \n\nCharging for outputs, not just access, ensures customers feel ROI, not resentment. Transparency and predictability turn pricing into a growth lever, not a source of churn.\n\nIf AI is the future, pricing should feel like progress\u2014not a throwback to 90s data overages."
+            },
+            {
+                "name": "Chris Miller",
+                "profile_url": "https://www.linkedin.com/in/chris-miller-435aa3100",
+                "comment": "maximus greenwald Now not a good time to talk you about my idea for our new Nights and Weekends warm leads pricing plan?"
+            },
+            {
+                "name": "Michael Hoy \ud83d\udc68\u200d\ud83d\ude80",
+                "profile_url": "https://www.linkedin.com/in/michaelthoy",
+                "comment": "I love this. And, at a B2B level those who focus on the user experience will win. This can't be something you do halfway. Must be crux to your GTM. "
+            },
+            {
+                "name": "Lewis Carhart",
+                "profile_url": "https://www.linkedin.com/in/lewiscarhart",
+                "comment": "The shift from charging for access to charging for outcomes is such a smart move. That\u2019s where real value aligns! \ud83d\ude80"
+            },
+            {
+                "name": "Vishal Biswas",
+                "profile_url": "https://www.linkedin.com/in/vishhflow",
+                "comment": "The shift from access-based to output-based pricing makes a lot of sense\u2014customers want to pay for results, not just usage. Curious to see how companies strike the right balance!"
+            },
+            {
+                "name": "Meg Bear",
+                "profile_url": "https://www.linkedin.com/in/megbear",
+                "comment": "I used the 90s kid usage example this week too."
+            },
+            {
+                "name": "Olivier D.",
+                "profile_url": "https://www.linkedin.com/in/olivierdanniau",
+                "comment": "That\u2019s exactly the switch we\u2019ve made at Sortlist! Clients buy a Sortlist+ subscription and get credits granted at the very beginning of their journey. This approach ensures they experience value upfront, rather than feeling like they\u2019re watching a taxi meter run up.\n\nSo far, the results are already positive, and we\u2019re excited to keep refining our pricing accordingly. The balance between monetization and user experience is key, and getting it right means better margins without frustrating customers.\n\nCurious to see how other AI-driven platforms handle this shift! \ud83d\ude80"
+            },
+            {
+                "name": "Pedro Cort\u00e9s",
+                "profile_url": "https://www.linkedin.com/in/pedrocort%C3%A9s",
+                "comment": "Hybrid pricing makes sense, but it all comes down to execution. "
+            },
+            {
+                "name": "Chris Petzoldt",
+                "profile_url": "https://www.linkedin.com/in/chrispetzoldt",
+                "comment": "Fully agree with your assessment Kyle Poyar. For B2B the predictability of cost is an important factor - in that case usage limits can't be hard but rather an agreement that repeated overage will automatically upgrade to a higher tier"
+            },
+            {
+                "name": "Burair Zaidi",
+                "profile_url": "https://www.linkedin.com/in/burair-zaidi-9337711b3",
+                "comment": "Let's discuss this more"
+            },
+            {
+                "name": "Steve Litzow",
+                "profile_url": "https://www.linkedin.com/in/stevelitzow",
+                "comment": "Insightful! AI pricing isn\u2019t just about cost it\u2019s about value, scalability, and staying ahead in a rapidly evolving market.\n\nKyle Poyar"
+            },
+            {
+                "name": "Dan Moore",
+                "profile_url": "https://www.linkedin.com/in/toobulkeh",
+                "comment": "As a user, usage credits is \ud83d\udca9\ud83d\udca9\n\n\nIt\u2019s proof that they don\u2019t understand the value and is a race to the bottom.\n\nValue-based pricing is hard, but \ud83d\udc51\n\nknows what I\u2019m talking about"
+            },
+            {
+                "name": "Tjitte Joosten",
+                "profile_url": "https://www.linkedin.com/in/tjittejoosten",
+                "comment": "Dan Moore usage-based can be value-based depending on your proposition. But its main advantage is really just to lower the barrier to commit for new customers.\n\nI rarely recommend anyone to go 100% usage-based. It's mainly a supplement in a great pricing strategy."
+            },
+            {
+                "name": "Siddharth Verma",
+                "profile_url": "https://www.linkedin.com/in/4r7ur",
+                "comment": "No one wants to feel like they\u2019re being charged just for trying something. If AI pricing models don\u2019t align with value, people will stop scaling up their usage."
+            },
+            {
+                "name": "Yavuz Tun\u00e7 Emran",
+                "profile_url": "https://www.linkedin.com/in/yavuz-tun%C3%A7-emran-305106136",
+                "comment": "The way you've broken down the dos and don'ts of implementing usage limits is really insightful, and I think it's especially important to prioritize transparency and predictability in pricing models."
+            },
+            {
+                "name": "Brent Hewitt",
+                "profile_url": "https://www.linkedin.com/in/brhewitt",
+                "comment": "Great summary \ud83d\udc4f"
+            },
+            {
+                "name": "Chad Piatek",
+                "profile_url": "https://www.linkedin.com/in/chad-piatek-795395101",
+                "comment": "usage > seats"
+            },
+            {
+                "name": "Tjitte Joosten",
+                "profile_url": "https://www.linkedin.com/in/tjittejoosten",
+                "comment": "Chad Piatek always? And for who?"
+            },
+            {
+                "name": "Antonio Romero",
+                "profile_url": "https://www.linkedin.com/in/antonioromero1",
+                "comment": "Very informative and great post! \n\nUsage pricing is a combination of both technical excellence and attention to detail for the specific use case."
+            },
+            {
+                "name": "Emanuel-Dominic Goetz",
+                "profile_url": "https://www.linkedin.com/in/emanueldominic",
+                "comment": "Kyle Poyar , such a deep dive into the intricacies of pricing models \u2013 you've really laid out some key insights here! \ud83d\udca1"
+            }
+        ]
+    },
+    {
+        "post_url": "https://www.linkedin.com/posts/kyle-poyar_marketing-messaging-sales-activity-7304504995733798912-pR_o?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpDsDQBWsuJRUHi8Hi0wD7UXBPTdob-8e8",
+        "comments": [
+            {
+                "name": "Rilwan Owolabi",
+                "profile_url": "https://www.linkedin.com/in/rilwan-owolabi-prepxus",
+                "comment": "Thanks, yourself and Robert Kaminski \ud83c\udfaf helped me realise this, so my focus has been around centralising a singular workflow (Product Discovery, mainly the research, analysis, prioritisation and ideation)."
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "Rilwan Owolabi Love that approach! A singular workflow for Product Discovery ensures teams don\u2019t get lost in scattered insights. "
+            },
+            {
+                "name": "Steven Forth",
+                "profile_url": "https://www.linkedin.com/in/stevenforth",
+                "comment": "This needs a bigger like button. The other anti pattern I would add is 'it's cheaper.' Selling on lower price becomes relevant only as software gets commoditized."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "\ud83d\udcaf"
+            },
+            {
+                "name": "Andrew Hatfield",
+                "profile_url": "https://www.linkedin.com/in/andrewhatfield",
+                "comment": "Saving time is the bare minimum definition of a product.\n\nPeople buy for one of three reasons, and these three reasons only.\n- Make money\n- Save money\n- Manage risk"
+            },
+            {
+                "name": "Andrew Hatfield",
+                "profile_url": "https://www.linkedin.com/in/andrewhatfield",
+                "comment": "Veer M. Yes, but that's the selection decision.\n\nFunctional, social, and emotional aspects affect WHAT they buy.\n\nMake money, Save Money, Manage Risk is WHY they're buying in the first place"
+            },
+            {
+                "name": "David Isaac Mathews",
+                "profile_url": "https://www.linkedin.com/in/davidisaacm",
+                "comment": "AIPath helps you find PMF from 3125 options. You have many good ideas for value propositions, which one is THE ONE? \n\nGet $200K in validation every 17 minutes, already applied to your product and sales teams daily needs with AIPath.one.\n\nFor build measure learn loops, useto test WHAT to build and then build the winners, not just promise a better VP.\n\nWe help you create and pre-test the value propositionsdiscussed, and support your product and GTM teams with daily workflow superpowers.\n\nTo get to PMF you need to be experimenting and validating faster to guide product and GTM teams.\n\n\n\n\n\n\nSingapore"
+            },
+            {
+                "name": "Dan Balcauski",
+                "profile_url": "https://www.linkedin.com/in/balcauski",
+                "comment": "If the end-user and buyer are the same it can work. For example, if you're selling \"prosumer\" software to freelancers or small-business owners. They want to cut their hours on non-core work and that's a benefit in and of itself. \n\nBut yes, if you have any form of \"buying committee\" or budget approver, completely agree."
+            },
+            {
+                "name": "Kim Courvoisier",
+                "profile_url": "https://www.linkedin.com/in/kim-courvoisier-517b945",
+                "comment": "This is gold \ud83e\udd47 \n\n\"But a business case built on saving time won\u2019t stand a chance of getting past the watchful eye of the CFO. \"\nTime savings:\n\ud83d\ude45\u200d\u2642\ufe0f Isn\u2019t differentiated.\n\ud83d\udc22 Doesn\u2019t create urgency in the buying process.\n\ud83d\udcb0 Doesn\u2019t give you pricing power."
+            },
+            {
+                "name": "James Killick",
+                "profile_url": "https://www.linkedin.com/in/james-killick",
+                "comment": "\ud83d\udcaf agree that focusing on how that extra time translates into tangible benefits like cost savings or revenue growth is way more impactful"
+            },
+            {
+                "name": "Daniel Musialek",
+                "profile_url": "https://www.linkedin.com/in/daniel-musialek",
+                "comment": "Time savings is just the starting point\u2014what truly sells is what that extra time enables. Buyers care about impact, not just efficiency. Nail that, and pricing power follows. "
+            },
+            {
+                "name": "Houman Asefi",
+                "profile_url": "https://www.linkedin.com/in/houmanasefi",
+                "comment": "time savings alone is table stakes, not a differentiator.\n\nWhat's fascinating is the psychological disconnect in how products are sold versus how budgets are actually allocated. CFOs don't approve $200K contracts because \"it saves time\"\u2014they approve them because they directly impact P&L metrics."
+            },
+            {
+                "name": "Aria Zanganeh",
+                "profile_url": "https://www.linkedin.com/in/zanganeh",
+                "comment": "This is so true about needing to focus on the bigger picture benefits, like reduced costs or increased revenue, rather than just time savings. I find that framing it this way really helps get buy-in from leadership"
+            },
+            {
+                "name": "Adam Stone",
+                "profile_url": "https://www.linkedin.com/in/astone1",
+                "comment": "Time saved will immediately be filled by another task, so a person doesn\u2019t care about time as their primary emotion"
+            },
+            {
+                "name": "Jono Andrews",
+                "profile_url": "https://www.linkedin.com/in/jono-andrews",
+                "comment": "I couldn\u2019t agree with you more. If your value prop is, \u201cwe save you time\u201d then congratulations you just scratched the surface of what your true software value is. You gotta dig into more customer research."
+            },
+            {
+                "name": "Stefan Kontschinsky",
+                "profile_url": "https://www.linkedin.com/in/kontschinsky",
+                "comment": "There\u2019s also that nuance with \u201ctime savings\u201d that distinguish between \u201cdone faster\u201d vs \u201cdone with less\u201d. While the latter can translate to headcount savings, the former can get people really excited if it means solving a customer problem faster or getting them to value quicker"
+            },
+            {
+                "name": "Lynn Miranda",
+                "profile_url": "https://www.linkedin.com/in/lynn-miranda-a8900a132",
+                "comment": "Absolutely agree! Time savings alone doesn't create a strong enough value proposition. It's all about how that saved time translates into real business outcomes like cost reduction or revenue growth. Showing the broader impact\u2014whether through efficiency gains or competitive advantage\u2014creates a more compelling case for buyers"
+            },
+            {
+                "name": "Daniel Conn",
+                "profile_url": "https://www.linkedin.com/in/daniel-conn-2744b5b",
+                "comment": "I think another thing is missed can you do things with AI that you can\u2019t currently do. I think a perfect example is in signal capturing. It would be impossible to do the type of signal capture (and processing) without it"
+            },
+            {
+                "name": "Bj\u00f6rn B.",
+                "profile_url": "https://www.linkedin.com/in/bjornfromnl",
+                "comment": "Extra time is only valuable if it leads to better outcomes. The real sell is what happens because of that saved time."
+            },
+            {
+                "name": "Aja Stuart",
+                "profile_url": "https://www.linkedin.com/in/aja-stuart-72aa29166",
+                "comment": "I love Jobs-to-be-Done interviews for this. Users will tell you the exact pain that drove them to sign up, or not. \n\nAnd yep, I've never heard anyone say \"I was just really desperate to save time\" "
+            },
+            {
+                "name": "Jeff Breunsbach",
+                "profile_url": "https://www.linkedin.com/in/jbreunsbach",
+                "comment": "The other item for teams to wrap their heads around: your customer doesn\u2019t spend 100% of their time in your product. Your product is a means to an end; it\u2019s part of their workflow. \n\nFigure out where in the workflow - and figure out if its the right workflow. Tons of value there."
+            },
+            {
+                "name": "Pedro Cort\u00e9s",
+                "profile_url": "https://www.linkedin.com/in/pedrocort%C3%A9s",
+                "comment": "100%. 'Saves time' is vague and forgettable."
+            },
+            {
+                "name": "Nataly Kelly",
+                "profile_url": "https://www.linkedin.com/in/natalykelly",
+                "comment": "Gold. This is part of why so many companies are struggling to figure out their monetization strategy with AI. The product value has to shine first and foremost. Melissa Coito \ud83d\ude4c"
+            },
+            {
+                "name": "Steve Litzow",
+                "profile_url": "https://www.linkedin.com/in/stevelitzow",
+                "comment": "Time savings alone won\u2019t win over the CFO, it\u2019s the tangible impact on cost reduction and revenue growth that truly seals the deal.\n\n Kyle Poyar"
+            },
+            {
+                "name": "Prateek Joshi",
+                "profile_url": "https://www.linkedin.com/in/prateek-joshi-infinite",
+                "comment": "Great point on getting to the actual thing that matters"
+            },
+            {
+                "name": "James Byrne",
+                "profile_url": "https://www.linkedin.com/in/james-byrne-supermetrics",
+                "comment": "Great explainer. 'Monetize' or 'be more efficient' is a much better value prop than save time. "
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "Most enterprise buyers don\u2019t care about \"saving time\" unless it ties to revenue or cost reduction. Kyle Poyar"
+            },
+            {
+                "name": "Marcos Rivera",
+                "profile_url": "https://www.linkedin.com/in/marcoslrivera",
+                "comment": "Shift your focus to long-term value by\n\n\u2705 Create urgency by showing impact\n\u2705 Connect savings to outcomes\n\u2705 Stand out with strong ROI\n\nWatch your sales conversations turn into conversions!\n\nGreat insights,"
+            },
+            {
+                "name": "Idris Murat Atakli",
+                "profile_url": "https://www.linkedin.com/in/idris-murat-atakli-phd",
+                "comment": "very straight forward explanation, thanks for the visual Kyle Poyar! you either help with cost, revenue maybe also compliance (de-risking), especially for the bigger businesses. "
+            },
+            {
+                "name": "Abhishek Sharma",
+                "profile_url": "https://www.linkedin.com/in/absheksharma",
+                "comment": "Time saved is just an empty jar ..its value depends on what you fill it with\nGreat reminder, Kyle!"
+            },
+            {
+                "name": "Jon Manning",
+                "profile_url": "https://www.linkedin.com/in/jon-manning-pricingprophets",
+                "comment": "Couldn\u2019t agree more, and I\u2019ve been saying this for years. Saving time is a commoditised benefit of most SaaS. Well said Kyle Poyar"
+            },
+            {
+                "name": "Kerry Morrison",
+                "profile_url": "https://www.linkedin.com/in/kmore",
+                "comment": "Amen my man. \n\nMore so no than ever, the case we make for \u201cvalue\u201d cannot just be a single thing, and time, while valuable, isn\u2019t enough."
+            },
+            {
+                "name": "Ami Heitner",
+                "profile_url": "https://www.linkedin.com/in/amiheitner",
+                "comment": "\ud83d\ude4c "
+            },
+            {
+                "name": "Manasi G.",
+                "profile_url": "https://www.linkedin.com/in/manasi-ghogare2004",
+                "comment": "\ud83d\udcafconnecting time savings to broader objectives is key. More often than not the time being saved is utilized to build more valueable features - proving out functional benefits of new features being built is critical (also time consuming)."
+            },
+            {
+                "name": "Wanda Cadigan",
+                "profile_url": "https://www.linkedin.com/in/wandacadigan",
+                "comment": "\ud83d\udcaf"
+            },
+            {
+                "name": "Mike Dalisay",
+                "profile_url": "https://www.linkedin.com/in/mikedalisay",
+                "comment": "Time savings alone won\u2019t make a product indispensable. When I built SociableKIT, the real value wasn\u2019t in automation\u2014it was in how businesses could better engage their audience. That\u2019s what makes people stick around."
+            },
+            {
+                "name": "Jeff Gapinski",
+                "profile_url": "https://www.linkedin.com/in/jeffrey-gapinski",
+                "comment": "Kyle Poyar , time saved means nothing if we can't turn it into real business value. "
+            },
+            {
+                "name": "Mel Zimmerman",
+                "profile_url": "https://www.linkedin.com/in/melzimmer",
+                "comment": "It's fascinating how shifting the focus from time savings to measurable business outcomes can amplify value! \u2728 \nhashtag\n#valueproposition"
+            },
+            {
+                "name": "Emanuel-Dominic Goetz",
+                "profile_url": "https://www.linkedin.com/in/emanueldominic",
+                "comment": "Kyle Poyar , such insightful points on value propositions; truly understanding the core benefits is crucial! \ud83c\udf1f"
+            }
+        ]
+    },
+    {
+        "post_url": "https://www.linkedin.com/posts/kyle-poyar_startup-ai-growth-activity-7305319050732077056-iRjF?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpDsDQBWsuJRUHi8Hi0wD7UXBPTdob-8e8",
+        "comments": [
+            {
+                "name": "Anuj Adhiya \ud83d\udcc8",
+                "profile_url": "https://www.linkedin.com/in/anujadhiya",
+                "comment": "I'm a giant fan of $/FTE - just wondering if you've found any nuances in how this is calculated given some roles are naturally closer to revenue than others (eg sales vs engineering) and can't be held to the same benchmark. \n\nAny learnings/tips to share to help think this through (or is this overthinking it)?"
+            },
+            {
+                "name": "Oliver Belanger",
+                "profile_url": "https://www.linkedin.com/in/oliverbelanger",
+                "comment": "Anuj Adhiya \ud83d\udcc8 for performance management complete different story of course. Roles should be held to very different standards depending on their nature."
+            },
+            {
+                "name": "Sergey Mann",
+                "profile_url": "https://www.linkedin.com/in/sergeymann",
+                "comment": "One of my absolute favorite SaaS metrics. And one that isn't talked enough about!"
+            },
+            {
+                "name": "Sergey Mann",
+                "profile_url": "https://www.linkedin.com/in/sergeymann",
+                "comment": "Kyle Poyar glad to hear and thank you for leading the charge here! \ud83d\ude4c"
+            },
+            {
+                "name": "David Speigel \ud83d\udd2e",
+                "profile_url": "https://www.linkedin.com/in/dspeigel",
+                "comment": "4d) Is a great way to game this metric. \nOtherwise, another great post with helpful examples. We all love a good benchmark! \n\n(Except that one person that fought me in the comments about benchmarks \ud83e\udd23)"
+            },
+            {
+                "name": "David Speigel \ud83d\udd2e",
+                "profile_url": "https://www.linkedin.com/in/dspeigel",
+                "comment": "Kyle Poyar Good point. I mean, this is a rule of thumb metric. Best to do additional due diligence. But given that it\u2019s getting more popular and it\u2019s easier than other metrics, I\u2019m glad you\u2019re posting about it!"
+            },
+            {
+                "name": "Rob Litterst",
+                "profile_url": "https://www.linkedin.com/in/roblitterst",
+                "comment": "Those recent numbers are absurd! How long until we\u2019re looking at ARR per AI agent? \ud83d\ude02"
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "Now that will be something to watch for \ud83d\udc40"
+            },
+            {
+                "name": "Moazzam Khan",
+                "profile_url": "https://www.linkedin.com/in/moazzamkhan1508",
+                "comment": "This reflects a significant shift in startup strategies.\nAdapting to these changes is crucial for sustained growth."
+            },
+            {
+                "name": "Sundus Tariq",
+                "profile_url": "https://www.linkedin.com/in/sundus-tariq1",
+                "comment": "With the shift towards capital efficiency, AI, and automation, how do you think traditional sales and marketing roles will evolve in the future? Will AI fully replace some roles, or will it enhance the way teams work?"
+            },
+            {
+                "name": "Electric Buzz",
+                "profile_url": "https://www.linkedin.com/company/electric-buzz/posts",
+                "comment": "It\u2019s incredible how quickly benchmarks have shifted, especially with the rise of AI and automation. Companies are really pushing the envelope on capital efficiency and using AI to scale smarter, not harder. Kyle Poyar"
+            },
+            {
+                "name": "Tara de Lis",
+                "profile_url": "https://www.linkedin.com/in/taradelis",
+                "comment": "As a Chief of Staff with 10 years of startup experience, I\u2019ve seen firsthand how lean, high-output teams succeed: fewer layers, broader roles, and a focus on strategic priorities over headcount. \n\nThe key is hiring the right people who can flex across functions without slowing down execution."
+            },
+            {
+                "name": "Pedro Cort\u00e9s",
+                "profile_url": "https://www.linkedin.com/in/pedrocort%C3%A9s",
+                "comment": "Wild to see how fast the bar is moving. AI and PLG are rewriting efficiency benchmarks, but I wonder if some companies are optimizing too hard for ARR per employee at the cost of long-term growth."
+            },
+            {
+                "name": "Bj\u00f6rn B.",
+                "profile_url": "https://www.linkedin.com/in/bjornfromnl",
+                "comment": "Startups are definitely getting smarter with fewer hires and more emphasis on efficiency. "
+            },
+            {
+                "name": "Samir P.",
+                "profile_url": "https://www.linkedin.com/in/samirp",
+                "comment": "This makes me think how many CXO look at ARR this way! "
+            },
+            {
+                "name": "Owol Destiny",
+                "profile_url": "https://www.linkedin.com/in/owoldestiny",
+                "comment": "Efficiency is the new flex\n\nAI and PLG are changing the game"
+            },
+            {
+                "name": "Jared Robin",
+                "profile_url": "https://www.linkedin.com/in/jaredrobin",
+                "comment": "This is the Swan AI \ud83e\udda2 metric Kyle Poyar \n\nGive Amos Bar-Joseph his flowers sir"
+            },
+            {
+                "name": "Jeff Gapinski",
+                "profile_url": "https://www.linkedin.com/in/jeffrey-gapinski",
+                "comment": "Kyle Poyar , isn\u2019t it fascinating how efficiency makes the numbers soar? "
+            },
+            {
+                "name": "Michael Himmelfarb",
+                "profile_url": "https://www.linkedin.com/in/michaelhimmelfarb",
+                "comment": "Very interesting. I'd expect ARR/employee to follow the same pattern that most innovations follow- huge margins for early entrants that decline over time as more and more competitors enter. Can't wait to see you track these numbers over the next 3-5 years and see where we end up."
+            },
+            {
+                "name": "Mathew Cagney",
+                "profile_url": "https://www.linkedin.com/in/mathewcagney",
+                "comment": "I think the key question for me is still to unlock great PLG, sales led and sales assisted deals are key to accelarate sales, increase avg deal ARR and help reduce churn. \n\nSo something more tangible to me is the average ARR return on AE/SDR and BDM/BDR pair salaries."
+            },
+            {
+                "name": "Abhishek Sharma",
+                "profile_url": "https://www.linkedin.com/in/absheksharma",
+                "comment": "We are seeing a shift from 'scaling with people' to 'scaling through systems'\n\nARR/FTE is the signal of a new ai-first company anatomy.. where each employee acts as a multiplier rather than just a contributor,"
+            },
+            {
+                "name": "Frank B.",
+                "profile_url": "https://www.linkedin.com/in/frank-bezema",
+                "comment": "Love the $/fte metric. Think point 1 is more an economic point than just founders discretion. There is less funding available, at least in Europe."
+            },
+            {
+                "name": "Pawe\u0142 Domalewski",
+                "profile_url": "https://www.linkedin.com/in/pawe%C5%82-domalewski00",
+                "comment": "Im curios how AI Support Agents will improve retention and expansion and therefore ARR with fewer headcounts"
+            }
+        ]
+    },
+    {
+        "post_url": "https://www.linkedin.com/posts/kyle-poyar_marketing-acquisition-growth-activity-7305590156764336128-12J7?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpDsDQBWsuJRUHi8Hi0wD7UXBPTdob-8e8",
+        "comments": [
+            {
+                "name": "David Peterson",
+                "profile_url": "https://www.linkedin.com/in/davidlpeterson3",
+                "comment": "Great advice. The key here, in my experience, is recognizing that you might need to evolve the product to fully take advantage of the channel. \n\nOften people think of the product as being static, and you're just choosing the best fit channel. Should be a conversation."
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "David Peterson The best teams co-evolve product & channel. Slack shifted from gaming to workplace chat. TikTok refined its creator tools. Any examples where this backfired?"
+            },
+            {
+                "name": "Rob Litterst",
+                "profile_url": "https://www.linkedin.com/in/roblitterst",
+                "comment": "Love the simplicity of this framework. Reminds me of Gaurav Vohra\u2019s Unfair Advantages framework."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "\ud83d\ude4c \u2014 all credit to Sandy on this one!"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Kyle, thanks for the opportunity to share this with Growth Unhinged. Great summary above, and I hope this resonates with more people \ud83d\ude4c "
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "THANK YOU \ud83d\ude4f for sharing your insights with the community!"
+            },
+            {
+                "name": "Scot Chisholm",
+                "profile_url": "https://www.linkedin.com/in/scotchisholm",
+                "comment": "love this kyle!"
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "Glad to hear it, Scot!"
+            },
+            {
+                "name": "Charles (Chip) Royce",
+                "profile_url": "https://www.linkedin.com/in/chiproyce",
+                "comment": "That 70% number matches reality - the power channel usually shows up early in user behavior patterns. Just need proper tracking from day 1 to spot it."
+            },
+            {
+                "name": "Andrew Capland",
+                "profile_url": "https://www.linkedin.com/in/andrewcapland",
+                "comment": "Every company should be experimenting with \"painted doors\" based on how quickly/ easily you can do this today with AI tools."
+            },
+            {
+                "name": "Jose Antonio Herrezuelo",
+                "profile_url": "https://www.linkedin.com/in/jaherrezuelo",
+                "comment": "So simple and to the point Sandy Diao.\nIt is multipurpose and valid for positioning, demand/led gen, sales narrative. . ."
+            },
+            {
+                "name": "Jose Antonio Herrezuelo",
+                "profile_url": "https://www.linkedin.com/in/jaherrezuelo",
+                "comment": "Sandy Diao I love the way you unpack the details in substack. A guide to clear the waters."
+            },
+            {
+                "name": "Ameya D.",
+                "profile_url": "https://www.linkedin.com/in/ameyadeshmukh10",
+                "comment": "Channel focus is key. Not a new concept by any means but an important one to get right for marketers. First came across it in the book Traction."
+            },
+            {
+                "name": "Andrew Chornyy",
+                "profile_url": "https://www.linkedin.com/in/andrew-chornyy-61814053",
+                "comment": "This framework is super practical! \ud83d\udd25 Focusing early on the right channels can save so much time and budget. A great next step could be setting clear success metrics early to know when to double down or pivot fast."
+            },
+            {
+                "name": "Fivos Aresti",
+                "profile_url": "https://www.linkedin.com/in/fivosaresti",
+                "comment": "100% agree with focusing on 1-2 channels at the beginning"
+            },
+            {
+                "name": "Max (Massimiliano) Madama",
+                "profile_url": "https://www.linkedin.com/in/maxmadama",
+                "comment": "Great visualisation and thinking Kyle. Main challenge based on my experience is the bottom part of the visual as that requires time and does not translate in near term demand, leads and pipeline generation. That make is it harder to justify the investment as the ROI is of longer term nature. what do you think?"
+            },
+            {
+                "name": "Jeff Gapinski",
+                "profile_url": "https://www.linkedin.com/in/jeffrey-gapinski",
+                "comment": "Kyle Poyar, finding that \"power channel\" is like finding gold\u2014precious and rare. "
+            },
+            {
+                "name": "Pedro Cort\u00e9s",
+                "profile_url": "https://www.linkedin.com/in/pedrocort%C3%A9s",
+                "comment": "Good points. Do you see more teams struggling with picking the wrong channel or hesitating to scale the right one?"
+            },
+            {
+                "name": "Gagan Biyani",
+                "profile_url": "https://www.linkedin.com/in/gaganbiyani",
+                "comment": "Easily the biggest miss of early stage growth teams: doing too many things instead of pouring as many resources as possible into the things that work.\n\nThe second biggest miss is very similar: treating each channel like it is going to be huge instead of testing your way into it.\n\nLove this post because it talks about both!"
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "Gagan Biyani The toughest part is saying no. Teams feel FOMO and keep \u201cjust testing\u201d new channels, even when one is clearly working. "
+            },
+            {
+                "name": "James Killick",
+                "profile_url": "https://www.linkedin.com/in/james-killick",
+                "comment": "This resonates massively. In fact, in the early stages, I think founders should just concentrate one one channel and scale it!"
+            },
+            {
+                "name": "Maja Voje",
+                "profile_url": "https://www.linkedin.com/in/majavoje",
+                "comment": "This is so good Kyle Poyar! I used to share this visual with my teams! Now I have a much better article to share \ud83e\udd20 "
+            },
+            {
+                "name": "Rohit Ranjan",
+                "profile_url": "https://www.linkedin.com/in/rohitranjan26",
+                "comment": "This framework is incredibly insightful, Kyle Poyar! Identifying and leveraging a product's natural distribution advantages is key. I'd add that understanding user behavior through data analytics can further refine channel selection. "
+            },
+            {
+                "name": "Steve Litzow",
+                "profile_url": "https://www.linkedin.com/in/stevelitzow",
+                "comment": "Great analysis! Sustainable growth isn\u2019t just about acquisition but optimizing retention and long term value.\n\nKyle Poyar"
+            },
+            {
+                "name": "Ben Williams",
+                "profile_url": "https://www.linkedin.com/in/theproductledgeek",
+                "comment": "Great post Kyle. I recently wrote a post called Focus Fuels Growth that has a very similar concept."
+            },
+            {
+                "name": "Runqiu (Rachel) Cai",
+                "profile_url": "https://www.linkedin.com/in/rqcai",
+                "comment": "Love the Claude prompts at the end. Super tactical article - kudos Sandy Diao!"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Runqiu (Rachel) Cai thank you, appreciate the feedback!"
+            },
+            {
+                "name": "Steven Forth",
+                "profile_url": "https://www.linkedin.com/in/stevenforth",
+                "comment": "I think we will need to add GEO into this, the genAI equivalent to SEO. How one shows up in threads on ChatGPT, Perplexity, etc. is becoming more and more important. We are seeing buyers use genAI to frame requirements, find and evaluate solutions."
+            },
+            {
+                "name": "Daniel Peier",
+                "profile_url": "https://www.linkedin.com/in/daniel-peier-868753152",
+                "comment": "Sebastian Schwelle"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Sebastian Schwelle In the framework here, social sharing is incentivized by social utility or rewards. If sharing something boosts a user's social credibility or provides a tangible benefit, it naturally encourages more sharing behaviors. For example, Strava users might take a screenshot of their run stats because they're proud and it gives them social value. In ecomm, buyers share purchases to get discounts or shopping points. These are examples of how social sharing become a growth loop to reach even more potential new customers!"
+            },
+            {
+                "name": "Chad Jardine",
+                "profile_url": "https://www.linkedin.com/in/chadjardine",
+                "comment": "Having a strategy to navigate the overwhelming list of potential channels is the difference between acceleration and spinning your wheels."
+            },
+            {
+                "name": "Veer M.",
+                "profile_url": "https://www.linkedin.com/in/veermanhas-webflow-expert",
+                "comment": "SaaS tools like Zapier & Notion scaled through deep integrations. Could \u2018product-as-distribution\u2019 be the missing framework here? Kyle Poyar"
+            },
+            {
+                "name": "Bj\u00f6rn B.",
+                "profile_url": "https://www.linkedin.com/in/bjornfromnl",
+                "comment": "Growth isn\u2019t about doing more\u2014it\u2019s about doing the right things, harder. ="
+            },
+            {
+                "name": "Jorian Hoover",
+                "profile_url": "https://www.linkedin.com/in/jorianhoover",
+                "comment": "this is so key during fundraising, too. if you can show VCs you've honed in on those top 1-2 channels that drive 70+% of users, that can be a game-changer"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Jorian Hoover good point- it shows that you understand what drives your growth and how to control it!"
+            },
+            {
+                "name": "Marcos Rivera",
+                "profile_url": "https://www.linkedin.com/in/marcoslrivera",
+                "comment": "Success = Identifying Power Channel + Testing + Aggressive Scaling\n\nUsing AI-powered tools for testing and content generation can give startups \n\nEdge to refine their messaging and acquisition strategies quickly,\n\nWithout overextending resources.\n\nGreat post,"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Marcos Rivera great summary"
+            },
+            {
+                "name": "Nikolas Chapoupis",
+                "profile_url": "https://www.linkedin.com/in/nikolas-chapoupis",
+                "comment": "If you found a channel that worked, would you \"bother\" to search for a second?\n\n(with the logic of maybe only sitting on a local maxima?!)"
+            },
+            {
+                "name": "Sandy Diao",
+                "profile_url": "https://www.linkedin.com/in/sandydiao",
+                "comment": "Nikolas Chapoupis Yes - you should constantly be searching to find your best natural advantages. Product distribution advantages shift as the markets you go after shift. The markets we target and features we sell usually grow when a company scales. "
+            },
+            {
+                "name": "Randy Shawn Fisher",
+                "profile_url": "https://www.linkedin.com/in/randyshawnfisher",
+                "comment": "This is gold Dr. Nimzing Ladep"
+            },
+            {
+                "name": "Chelsea Wilson",
+                "profile_url": "https://www.linkedin.com/in/chelsea-wilson-b18777121",
+                "comment": "Love the focus on matching product advantages to acquisition channels - so strategic, Sandy Diao! "
+            },
+            {
+                "name": "Kamil Ruczynski",
+                "profile_url": "https://www.linkedin.com/in/kamilruczynski0",
+                "comment": "great framework and very timely!"
+            }
+        ]
+    },
+    {
+        "post_url": "https://www.linkedin.com/posts/kyle-poyar_unified-gtm-deck-activity-7305941454005100544-XR08/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACpDsDQBWsuJRUHi8Hi0wD7UXBPTdob-8e8",
+        "comments": [
+            {
+                "name": "Anirudh Madhavan",
+                "profile_url": "https://www.linkedin.com/in/anianroid",
+                "comment": "I\u2019m building a mini tool drop that will just not let you run out of GTM tactics to run. I call it the Playmaker (made with fire crawl, deep research (mistral, gpt) etc\u2026) that creates hyper personalized GTM plays specific for your business reading signals and data."
+            },
+            {
+                "name": "Anirudh Madhavan",
+                "profile_url": "https://www.linkedin.com/in/anianroid",
+                "comment": "Nachiketas Ramanujam Sathish Sharma this is it. Kyle Poyar just laid down our MVP plan \ud83e\udef6"
+            },
+            {
+                "name": "Leisl Bailey",
+                "profile_url": "https://www.linkedin.com/in/leislbailey",
+                "comment": "100% - Emily Kramer gave a great tactical list for doing this in her recent newsletter. https://substack.com/@emilyjkramer/p-157991836"
+            },
+            {
+                "name": "Anirudh Madhavan",
+                "profile_url": "https://www.linkedin.com/in/anianroid",
+                "comment": "Leisl Bailey wow. This is gold. Thanks for sharing"
+            },
+            {
+                "name": "Kyle Coleman",
+                "profile_url": "https://www.linkedin.com/in/kyletcoleman",
+                "comment": "This is how we\u2019re structured at Copy.ai. Gotta say, so far so good!"
+            },
+            {
+                "name": "Millie Beetham",
+                "profile_url": "https://www.linkedin.com/in/milliebeetham",
+                "comment": "Kyle Coleman unified funnel is the future!"
+            },
+            {
+                "name": "Tamara Ceman",
+                "profile_url": "https://www.linkedin.com/in/tamaraceman",
+                "comment": "Yes \ud83d\udc4f burn MQL definitions to the ground. I'd argue we should do the same with typical SQL definitions, too, and use more intent-focused segments that are more fluid. I posted something on this topic a couple of weeks ago, seems that quite a few people agree but aren't sure where to start. "
+            },
+            {
+                "name": "Tamara Ceman",
+                "profile_url": "https://www.linkedin.com/in/tamaraceman",
+                "comment": "Kyle Poyar for a minute there I was like - Gaga Mayhem, Arcane Mayhem, or the 1984 death metal \ud83e\udd23 All that to say I need coffee. "
+            },
+            {
+                "name": "Oyku \u2600\ufe0f Sorgun Erakkus",
+                "profile_url": "https://www.linkedin.com/in/oyku-sorgun",
+                "comment": "That's such a gem. \ud83e\udde1 I think we see it changing as the market shifts even quicker (New tools making it more efficient, the acquisition is getting tougher, and it's easier to build, but tougher to distribute), and the leaky buckets cannot stay that way anymore. \n\nI recently felt a similar pain and created an old vs new way infographic. Would love to hear your opinion. :)"
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "Oyku \u2600\ufe0f Sorgun Erakkus great cheatsheet!"
+            },
+            {
+                "name": "Abby Borden",
+                "profile_url": "https://www.linkedin.com/in/abby-borden",
+                "comment": "ICP is my favorite 3 letter word."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "Abby Borden it\u2019s a wonderful TLA \ud83d\ude0a"
+            },
+            {
+                "name": "Peter Sobotta",
+                "profile_url": "https://www.linkedin.com/in/psobotta",
+                "comment": "Dead on. Love the ICP visual on slide 8. Perfect chart for an investor deck."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "Thanks, Peter!"
+            },
+            {
+                "name": "Sarah Furniss",
+                "profile_url": "https://www.linkedin.com/in/smurphyc",
+                "comment": "love this Kyle Poyar - we're doing it at the contact-level now too which is a little trickier but when we get it right it's very helpful."
+            },
+            {
+                "name": "Kyle Poyar",
+                "profile_url": "https://www.linkedin.com/in/kyle-poyar",
+                "comment": "The good ole account vs contact nightmare\u2026 ahem, fun :-)"
+            },
+            {
+                "name": "Sanju P.",
+                "profile_url": "https://www.linkedin.com/in/sanjupancholi",
+                "comment": "Somewhere along the way, the process tookover the objective and output started to over shadow the outcome. \n\nThis seems like move towards simplicity with back to first principles that determine the product in the first place:- \n\n1. Make something people want\n2. Find these people - prospecting\n3. Explain your value prop - marketing\n4. Convince them to use your product - sell\n5. Deliver value - customer success.\n\nRepeat.\n\nThe evolution of GTM stack will be delivering on this simplicity by continuous information flow, real-time synthesis of insights, and making it easy for the human in the loops to operationalize them."
+            },
+            {
+                "name": "Anjai \"AJ\" Gandhi",
+                "profile_url": "https://www.linkedin.com/in/anjaigandhi",
+                "comment": "Kyle Poyar, agree with you massively. Baxter Planning fully operationalizes this Account centric pipeline approach. What I love is that they measure the ABX buyers journey through the funnel week on week so they can measure their progress. Kudos to CRO Marten Gustafsson who was doing this even before CMO Andrea Hayton arrived. Though Andrea has helped moved the ball so much forward in the last 5 months since she joined. Excited to watch the progress this year!"
+            },
+            {
+                "name": "Andrea Hayton",
+                "profile_url": "https://www.linkedin.com/in/andreahayton",
+                "comment": "Thanks for the shout out, AJ. Your partnership has also been incredibly impactful here!"
+            },
+            {
+                "name": "Chelsea Argabrite",
+                "profile_url": "https://www.linkedin.com/in/chelsea-argabrite",
+                "comment": "Such a good take - deliver value to the teams that need it most - every function is responsible for the growth of relationships"
+            },
+            {
+                "name": "Nat Guy",
+                "profile_url": "https://www.linkedin.com/in/natguy",
+                "comment": "Love it. \ud83e\udd18\n\nGTM \u2260 MQL (just one moment along their journey) but instead = \u201corchestrating *everything* that contributes to [ICP] pipeline\u201d\u2026\n\n\u2026as measured by:\n\n\u201cIf we shifted to an account-centric view, we'd measure:\u201d\n\n1. How many accounts are in our ICP?\n\n2. Where are those accounts in their buying journey with us?\n\n3. What activities are most effective at influencing accounts along that journey?\u201d\n\nAnd diving into 2. ICP GTM pipeline:\n\n\u201cOut of every account in your ICP: what % have you:\n- a) identified\n- b) are aware of you\n- c) are interested in your value prop\n- d) are considering you for a purchase\n- e) are selecting a vendor\n- f) have chosen your product."
+            },
+            {
+                "name": "NavigateIQ",
+                "profile_url": "https://www.linkedin.com/company/navigateiq/posts",
+                "comment": "Great advice on the new GTM paradigm! That's what we're aiming to solve with new tools and measurement capabilities to help ABM and ABX marketers know what's working and what's not with their campaigns to build pipeline."
+            },
+            {
+                "name": "John Williams",
+                "profile_url": "https://www.linkedin.com/in/growthcro",
+                "comment": "Slide 6 is the mic drop. When this is done, everything (yes, everything) that flows from here is worthy of your team's energy and passion."
+            },
+            {
+                "name": "Subhanjan Sarkar",
+                "profile_url": "https://www.linkedin.com/in/subhanjansarkar",
+                "comment": "This is so well articulated Kyle. I think for most categories in B2B ABS ( Account based strategy) or working way in advance with Ideal Prospective Customer Companies is key. Most buying will happen over a long period of internal identification of needs, internal evaluation ( possibly ability to solve/build internally) - vendors come way later in the flow of decisions. If you are working on the first two steps (slide7) you are likely to be a part of the balance 4. Many who will not go to steps 4-6 today could come back to this later - as this was potentially not the right time for them. Only point that may be worth adding to this is what stage the buyer has to be internally in their consideration/buying journey corresponding to these 6 steps that the seller will be able to identify. Nice stuff for the weekend. \ud83d\udc4f \ud83d\udc4f"
+            },
+            {
+                "name": "Raimundo Veloso",
+                "profile_url": "https://www.linkedin.com/in/raimundo-veloso-0690785",
+                "comment": "About the Ideal Customer Profile (ICP) the following 3 apprehensions arise for me:\n(1) Could lead to a narrow view of the potential market and limit the exploration of new customer profiles or untapped markets. Companies tend to focus only on those customers who have similar characteristics to those who are already successful for their business. This can lead to the exclusion of customers with different, but equally valuable, characteristics who might be interested in the product, service or solution.\n(2) Too Focused on demographics, not enough on customer behavior and needs.\n(3) And one question, identifies and puts the focus on delivering transformational experiences as a Business Model (helping customers undergo transformations in their lives, rather than merely satisfying their needs or wants)?\nBest"
+            },
+            {
+                "name": "James D. Wilton",
+                "profile_url": "https://www.linkedin.com/in/jamesdwilton",
+                "comment": "Great breakdown, Kyle\u2014especially #4. Thinking about ABX in terms of an ICP funnel makes it much more actionable.\n\nOn the pricing side, this shift in GTM also changes how companies monetize product-led and outbound-driven demand. If pipeline is built across multiple touchpoints (marketing, product, ops, etc.), then pricing strategies need to adapt:\n\u2705 Freemium & trial models need to be designed for seamless conversion, since product is playing a bigger role in acquisition.\n\u2705 Expansion pricing should reflect how accounts grow and engage over time, not just an initial deal size.\n\u2705 Sales-assisted motions should align with pricing tiers\u2014ensuring reps can add value without forcing unnecessary friction.\n\nI\u2019m a big believer in \"Pricing Fueled Growth\"\u2014the idea that pricing can be truly transformational for growth, but its potential is only maximized when fully aligned with Product, Rev Ops, and\u2014of course\u2014your GTM strategy and engine."
+            },
+            {
+                "name": "Casey Carey",
+                "profile_url": "https://www.linkedin.com/in/caseykcarey",
+                "comment": "We cobbled this together at Google in 2015 when there were really no tools to help; we basically made Marketo and ABM tool.\n\nI fully launched this strategy in 2018 using 6sense and am on my third version of moving a company from MQLs to integrated account-based campaigns using ICP and intent data.\n\nIt's hard to wean a company off the MQL volume addiction, but once you prove there is a better way, there's no going back."
+            },
+            {
+                "name": "Morgan Gebhardt",
+                "profile_url": "https://www.linkedin.com/in/morgan-a-gebhardt",
+                "comment": "Kyle Poyar I may be the proverbial choir to which you're preaching, but it don't mean my \"amen\" is any less valid. \ud83d\ude09\n\nHaving run 1:1, 1:Few, and 1:Many ABX campaigns - and having executed highly-targeted Enterprise motions before AB-anything was a thing - I can strongly say that this is the way....*IF* you have a strong handle on your ICP & TAM/TRM/TSM. If you don't, you've got bigger problems than figuring out how to shift into ABX.\n\nAnd your point #5 about Marketing being the orchestration point, including owning S/BDRs?\n\nThis was a big topic of discussion at this past Tuesday'sroundtable.\n\nThe strong consensus of 30+ seasoned revenue leaders there?\n\n\"YUP\". \ud83d\udc4d"
+            },
+            {
+                "name": "Andrew Garcia",
+                "profile_url": "https://www.linkedin.com/in/theandrewgarcia",
+                "comment": "I'm totally with you on the MQL thing being broken. The whole account-based approach just makes so much more sense. \n\nQuick question: how do you think smaller teams can effectively manage all the signals and data for ABX without getting overwhelmed? Also, that ABX chart idea is rad. Can't wait to try it out!"
+            },
+            {
+                "name": "Dave J.",
+                "profile_url": "https://www.linkedin.com/in/davidjacksonuk",
+                "comment": "Kyle I agree with your proposed revised metrics. ICP fit score is something I have been using and advocating for many years. \n\nI want to take issue with one point. Your GTM metrics ends at the close of the first deal, when for recurring revenue businesses most revenue comes after that. Measuring ICP fit\u2019s impact on retention, expansion and advocacy is key to profitable revenue. It is also a significant factor in operational issues like cost to serve, time to first value and recurring value achievement. GTM does not stop when the first sale is closed.\n\nThe work I and others are doing at the CLGForum () is aimed at helping people understand and implement a joined up approach to GTM that spans the entire customer lifecycle."
+            },
+            {
+                "name": "Sundus Tariq",
+                "profile_url": "https://www.linkedin.com/in/sundus-tariq1",
+                "comment": "The shift from MQLs to account-based metrics makes so much sense \u2014 it\u2019s all about targeting the right accounts at the right time. \nAnd aligning sales, marketing, product, and ops? That\u2019s how you drive real pipeline growth. "
+            },
+            {
+                "name": "Srinivas S.",
+                "profile_url": "https://www.linkedin.com/in/srinivas-s-2951101",
+                "comment": "Love this Kyle Poyar and makes total sense. I think two critical assumption in this is that 1) companies are good at identifying their ICP, and 2) can stay focused long enough and comfortably take a bet on that ICP to instrument this GTM motion and make the right product investments to either prove it right/wrong and pivot quickly (when necessary). \n\nDon't disagree with this at all, but more so challenge B2B SaaS companies on the principles of focus and prioritization. 'Spray and pray' seems like a logical 'large TAM' argument but when none of the segments within that 'large TAM' are consistently and predictably buying, adopting, and retaining, did 'spray and pray' really work?"
+            },
+            {
+                "name": "Scott Barghaan",
+                "profile_url": "https://www.linkedin.com/in/sbarghaan",
+                "comment": "This is so good. Slide 8 is a tremendous visual. Thanks for putting it out there. \ud83d\udcaa "
+            },
+            {
+                "name": "Brandon Carlos",
+                "profile_url": "https://www.linkedin.com/in/brandoncarlos",
+                "comment": "Yes to everything here Kyle, especially point #3. \n\nI\u2019ll add one more thing: leaders building companies today need to understand the paradigm for running any/all of these functions (marketing, product and customer ops) has changed. I am actively making decisions on candidates across all of these functions based on whether they understand this and are putting in the work to upskill and keep up with the pace of innovation."
+            },
+            {
+                "name": "Mehmet \u00d6zkara",
+                "profile_url": "https://www.linkedin.com/in/mehmetozkara",
+                "comment": "You explained it wonderfully Kyle Poyar! I\u2019d like to add a point to your approach; the alignment of marketing and sales teams should also be considered in this process. In a world where silos are breaking down, the mechanism you described is even more likely to succeed. \ud83d\udc4d "
+            },
+            {
+                "name": "Jonathan Tice",
+                "profile_url": "https://www.linkedin.com/in/jonathandtice",
+                "comment": "Kyle Poyar Spot on advice! Cheers to this ending the MQL / SQLs debates and the finger pointing b/n \ud83d\udc49 sales and marketing \ud83d\udc48.  I've seen similar success with this approach when helping founders build or rebuild GTM motions\u2014starting with ICP account clarity and ensuring everyone's on the same page regarding pipeline entry i.e. \"considering.\" \n\nThis is key to avoiding breakdowns and separate views in different functions."
+            },
+            {
+                "name": "Yavuz Tun\u00e7 Emran",
+                "profile_url": "https://www.linkedin.com/in/yavuz-tun%C3%A7-emran-305106136",
+                "comment": "Agree that moving to account based metrics and having marketing orchestrate all pipeline activities is key. Excited for the impact of next gen tech in this space. "
+            },
+            {
+                "name": "Meg Bear",
+                "profile_url": "https://www.linkedin.com/in/megbear",
+                "comment": "such an important topic - going to be a lot of discomfort in the entire value chain of this shift but it's necessary."
+            },
+            {
+                "name": "Martha Schwartz",
+                "profile_url": "https://www.linkedin.com/in/martha-schwartz-ba08846",
+                "comment": "This tracks with what I'm hearing from clients. There's definitely a gap in being able to measure ABX, but so much promise in next-gen tech and measurement tools that I'm excited about. "
+            },
+            {
+                "name": "Abhishek Gupta",
+                "profile_url": "https://www.linkedin.com/in/abhishekgupta1985",
+                "comment": "Isn't this how traditional B2B firms operated? \nPurely from a selling perspective, there was a supply demand gap due to which some new digital businesses were able to succeed relying on MQLs, now with that gap narrowing down, the businesses are going back to the more typical sales cycle "
+            },
+            {
+                "name": "Will Fisher",
+                "profile_url": "https://www.linkedin.com/in/willfisher1",
+                "comment": "This is wild - I just changed pipeline to report deals by ICP Fit and Non-ICP and am re-running all reports by ICP. WE just had that call an hour ago. "
+            },
+            {
+                "name": "Jeff Ignacio",
+                "profile_url": "https://www.linkedin.com/in/jeffbethechange",
+                "comment": "Also i think it's interesting is that 'what's old is new again'. AIDA (awareness, interest, desire, action) supplanted by predictable revenue (L>MQL>SAL>SQL) supplanted by Awareness, interest, consideration, etc."
+            },
+            {
+                "name": "Steven Forth",
+                "profile_url": "https://www.linkedin.com/in/stevenforth",
+                "comment": "This is incredibly timely for us at Ibbaka. We have recently (like this week) decided we got our ICO wrong and have been making adjustments. Do you have guidance on how to figure out your ICP?"
+            },
+            {
+                "name": "Muhammad Mehedi Hasan",
+                "profile_url": "https://www.linkedin.com/in/mehedi-webflow-dev",
+                "comment": "I agree, marketing is definitely becoming the key player in pipeline generation. What\u2019s the biggest shift you\u2019ve seen in how marketing teams are taking ownership of the entire GTM process?"
+            },
+            {
+                "name": "Yaron Schechtman",
+                "profile_url": "https://www.linkedin.com/in/yaronschechtman",
+                "comment": "Its evolving indeed, right now seems like the new GTM is being rebuilt from scratch.\nthe influence of the new tools is drammaticly shaking the game, most of the legacy players in slide 11 are going to disappear or evolve"
+            },
+            {
+                "name": "Ali Naqvi",
+                "profile_url": "https://www.linkedin.com/in/alinaqviamrohvi",
+                "comment": "A proper ABM initiative involves Sales, Marketing, Product, and Customer team. I haven't measured MQLs for over 10 years."
+            },
+            {
+                "name": "Jorge Alc\u00e1ntara",
+                "profile_url": "https://www.linkedin.com/in/jorgeakairos",
+                "comment": "Love that chart, I need it nailed in my office. Do you take orders? \ud83d\ude06 "
+            },
+            {
+                "name": "Pedro Cort\u00e9s",
+                "profile_url": "https://www.linkedin.com/in/pedrocort%C3%A9s",
+                "comment": "If you're not tracking where ICP accounts are in their journey, you're basically flying blind."
+            },
+            {
+                "name": "Tony Steen",
+                "profile_url": "https://www.linkedin.com/in/tony-steen",
+                "comment": "I see a world coming soon where ABM isn't constrained by high ACVs"
+            },
+            {
+                "name": "Archit Anand",
+                "profile_url": "https://www.linkedin.com/in/archit-anand",
+                "comment": "This is spot on! I always tell my clients that focusing on ICP pipeline over outdated MQL metrics is the way forward. GTM is evolving fast, and the best teams are the ones adapting. Love the insights! \ud83d\ude80"
+            },
+            {
+                "name": "Ben Snyder",
+                "profile_url": "https://www.linkedin.com/in/bsnydr",
+                "comment": "Can confirm this works, been my MO for the last couple of years. MQL has never made sense pre series B."
+            },
+            {
+                "name": "Dan Rosenthal",
+                "profile_url": "https://www.linkedin.com/in/dan-m-rosenthal",
+                "comment": "ABM is indeed the way to go in 2025. Focusing resources on who you can best serve"
+            },
+            {
+                "name": "Chuck Moxley",
+                "profile_url": "https://www.linkedin.com/in/chuckmoxley",
+                "comment": "This!"
+            },
+            {
+                "name": "Jeff Ignacio",
+                "profile_url": "https://www.linkedin.com/in/jeffbethechange",
+                "comment": "Kyle Poyar you're making me rethink my RevOps courses. Time to rebuild my material \ud83d\ude05"
+            },
+            {
+                "name": "Santanu DasGupta",
+                "profile_url": "https://www.linkedin.com/in/dasguptasantanu",
+                "comment": "Hi Kyle Poyar well laid out. The GTM reset is probably 1% adoption. Most companies are happy to turn on the spam cannon because they don't have a clear idea of their ICP and how to build out one. the new stack will help you set this up."
+            },
+            {
+                "name": "Jibran Zia",
+                "profile_url": "https://www.linkedin.com/in/jibran-zia",
+                "comment": "Insightful"
+            },
+            {
+                "name": "Marcus Standish",
+                "profile_url": "https://www.linkedin.com/in/marcusstandish",
+                "comment": "Very interesting take, well articulated!"
+            },
+            {
+                "name": "Alex Rabke",
+                "profile_url": "https://www.linkedin.com/in/ajrabke",
+                "comment": "Spot on - It\u2019s a fun time to be in GTM!"
+            },
+            {
+                "name": "Dustin Amrhein",
+                "profile_url": "https://www.linkedin.com/in/dustinamrhein",
+                "comment": "Intense ICP focus on the frontend will also generally improve GRR and NRR on the backend"
+            },
+            {
+                "name": "Rabah Rahil",
+                "profile_url": "https://www.linkedin.com/in/rabahrahil",
+                "comment": "this is strong."
+            },
+            {
+                "name": "Ben Halperin",
+                "profile_url": "https://www.linkedin.com/in/ben-halperin-6975421a4",
+                "comment": "Kyle Poyar, after your talk on the SKO last month - we understood that\u2019s how we need to play and that\u2019s the right focus. Thanks a lot for making things clearer \ud83d\ude4c\ud83c\udffb"
+            },
+            {
+                "name": "Jeff Gapinski",
+                "profile_url": "https://www.linkedin.com/in/jeffrey-gapinski",
+                "comment": "Kyle Poyar , moving past MQLs opens the door to more meaningful engagement, doesn\u2019t it? 2BMarketing"
+            },
+            {
+                "name": "Millie Beetham",
+                "profile_url": "https://www.linkedin.com/in/milliebeetham",
+                "comment": "Wow - I literally just gave this exact presentation to a customer of ours. Kyle Poyar even the enterprise is screaming for this evolution. We really should jam on the pod soon."
+            },
+            {
+                "name": "Chetan Somani",
+                "profile_url": "https://www.linkedin.com/in/somanichetan",
+                "comment": "Agree 100%. Thanks Kyle. Often, the biggest challenge is finding that ICP."
+            },
+            {
+                "name": "Cyril Gupta",
+                "profile_url": "https://www.linkedin.com/in/cyrilgupta",
+                "comment": "GTM leaders who embrace this holistic, account-based approach will outpace those stuck in the old playbook. Great insights Kyle Poyar"
+            },
+            {
+                "name": "Otavio Ventura",
+                "profile_url": "https://www.linkedin.com/in/otavio-ventura-4a323114",
+                "comment": "Pedro Lage , Fernanda Oliveira , Adriano Jesus Costa , Vitor Hugo Vila Verde , Vin\u00edcius Pinto , Pedro Escarabelin"
+            },
+            {
+                "name": "Marcos Rivera",
+                "profile_url": "https://www.linkedin.com/in/marcoslrivera",
+                "comment": "Marketing + Sales + Product + Ops = Modern GTM Success\n\nAs the market evolves, so must the way we approach GTM. \n\nGreat insights, Kyle"
+            },
+            {
+                "name": "Ayush Shrivastava",
+                "profile_url": "https://www.linkedin.com/in/ayushshrivastavaa",
+                "comment": "Love this"
+            },
+            {
+                "name": "Jay S.",
+                "profile_url": "https://www.linkedin.com/in/jaysen25",
+                "comment": "This makes so much sense Kyle Poyar The best teams aren\u2019t siloed anymore - marketing, sales and product all play a role in building pipeline!"
+            },
+            {
+                "name": "Tharun Sonti",
+                "profile_url": "https://www.linkedin.com/in/tharun-sonti",
+                "comment": "Steve Patti - thoughts?"
+            },
+            {
+                "name": "Steve Patti",
+                "profile_url": "https://www.linkedin.com/in/stevepatti",
+                "comment": "Tharun Sonti there are some good thoughts in Kyle\u2018s post, but as often happens when SaaS leaders share their POV, \u201cB2B\u201d is mistakenly used instead of \u201cSaaS\u201d specifically. The dynamics of the SaaS sector do not reflect broader B2B \u2014 nor does the newly reinvented definition of GTM that the SaaS crowd has been pushing for the past 18 months.\n\nBecause many SaaS leaders believe that Marketing is a \u201c1 P\u201d (promotion) function it gets reduced to little more that an extension of the Sales organization (the latter being a POV that Chris Walker shared 3 years ago).\n\nSo it comes as no surprise that virtually all of the GTM posts by SaaS marketers reduce/redefine the classic go-to-market function as little more than Sales and Marketing pipeline orchestration, while overlooking the other core functions required to bring a product or service to market.\n\nI routinely post/share the following Bain & Co. article that contains two excellent visual process diagrams (near the bottom of the article) that properly illustrate what goes into GTM:\n\n\n\nReal GTM is more than a menu of inbound and outbound pipeline generation tactics, and it misses the entire concept altogether."
+            },
+            {
+                "name": "Steve Litzow",
+                "profile_url": "https://www.linkedin.com/in/stevelitzow",
+                "comment": "Insightful! A unified GTM strategy is a game changer alignment across teams fuels sustainable growth.\n\nKyle Poyar"
+            },
+            {
+                "name": "Devashish Sharma",
+                "profile_url": "https://www.linkedin.com/in/devashishsharma",
+                "comment": "What are some tools we can use to visualise leads in buckets mentioned in slide 8? Kyle Poyar cc Mohsen Hadianfard"
+            },
+            {
+                "name": "Matthew Stammers",
+                "profile_url": "https://www.linkedin.com/in/mattstammers",
+                "comment": "Justin Vaughan-Brown how well do we do this today?"
+            },
+            {
+                "name": "Mason Goodridge",
+                "profile_url": "https://www.linkedin.com/in/mason-goodridge-13b042137",
+                "comment": "Bang on the money. Ad spend + effort should ONLY ever go into ICP accounts. I'd like to throw GoodFit.io into the ring of next gen tech for mapping ICP accounts. Sits on top of a ton of hard to find data points. Eg specific team sizes, if you can only sell into BDR/AE teams. "
+            },
+            {
+                "name": "Mary H.",
+                "profile_url": "https://www.linkedin.com/in/maryhuan9",
+                "comment": "\ud83d\udd25 "
+            },
+            {
+                "name": "Gustavo Vedotti",
+                "profile_url": "https://www.linkedin.com/in/gustavovedotti",
+                "comment": "Alan Prando Fernando Barros, CMX Bruno Morozini"
+            },
+            {
+                "name": "Rasul Shaikh",
+                "profile_url": "https://www.linkedin.com/in/rasulshaikh",
+                "comment": "MQL"
+            },
+            {
+                "name": "Gene K.",
+                "profile_url": "https://www.linkedin.com/in/gene-kimball",
+                "comment": "Bookmarking Slide 7 - thanks, Kyle Poyar"
+            },
+            {
+                "name": "Sam Murdoch",
+                "profile_url": "https://www.linkedin.com/in/murdochsam",
+                "comment": "Optik"
+            },
+            {
+                "name": "Michelle Gilmore",
+                "profile_url": "https://www.linkedin.com/in/michellejoygilmore",
+                "comment": "Would love the amazing slide deck please, Kyle Poyar \ud83d\ude4f "
+            },
+            {
+                "name": "Cassiane Vilvert",
+                "profile_url": "https://www.linkedin.com/in/cassianevilvert",
+                "comment": "Alejandro Osorio \"ICP pipeline\""
+            },
+            {
+                "name": "Cathal Nugent",
+                "profile_url": "https://www.linkedin.com/in/cathalnugent",
+                "comment": "MQL"
+            },
+            {
+                "name": "Elisha C.",
+                "profile_url": "https://www.linkedin.com/in/elishachowdhary",
+                "comment": "MQL"
+            },
+            {
+                "name": "Lena Waters",
+                "profile_url": "https://www.linkedin.com/in/lenawaters",
+                "comment": "Laura Hibben Jeff Bedford :)"
+            },
+            {
+                "name": "Oren Greenberg",
+                "profile_url": "https://www.linkedin.com/in/orengreenberg",
+                "comment": "Yup, this is the way. This is a variant of the playbook I develop for clients (each is custom though). The problem (one of them anyway) is the inefficiency in marketing inflates CAC so being targeted is key to get the economics to work."
+            },
+            {
+                "name": "Soung Lee",
+                "profile_url": "https://www.linkedin.com/in/sounghlee",
+                "comment": "MQL"
+            },
+            {
+                "name": "Jarrad W.",
+                "profile_url": "https://www.linkedin.com/in/jarradwarren",
+                "comment": "Alexander Falkingham Tim Johnston for Ent"
+            },
+            {
+                "name": "Chas Larios",
+                "profile_url": "https://www.linkedin.com/in/chaslarios",
+                "comment": "\ud83c\udfaf yes!"
+            },
+            {
+                "name": "Steven Forth",
+                "profile_url": "https://www.linkedin.com/in/stevenforth",
+                "comment": "MQL"
+            },
+            {
+                "name": "Jerry Shih",
+                "profile_url": "https://www.linkedin.com/in/jerrycshih",
+                "comment": "Jaakko Iso-J\u00e4rvenp\u00e4\u00e4"
+            },
+            {
+                "name": "Igor Boshoer",
+                "profile_url": "https://www.linkedin.com/in/igorboshoer",
+                "comment": "Great challenge!"
+            },
+            {
+                "name": "Vincent Plassard",
+                "profile_url": "https://www.linkedin.com/in/vincentplassard",
+                "comment": "Great points! I actually shared a post on this a few days ago, discussing how we pilot our ABX motion at Userled: https://www.linkedin.com/posts/vincentplassard_abm-isnt-just-about-targeting-the-right-activity-7305131644057800704-S6fV"
+            },
+            {
+                "name": "Stefani Bodza",
+                "profile_url": "https://www.linkedin.com/in/stefani-bodza",
+                "comment": "Jules Delille"
+            },
+            {
+                "name": "Gina P.",
+                "profile_url": "https://www.linkedin.com/in/gina-principato",
+                "comment": "Jeff Sirkin Daryl Pereira good read here"
+            },
+            {
+                "name": "Jeff Sirkin",
+                "profile_url": "https://www.linkedin.com/in/jeffsirkin",
+                "comment": "Really good stuff!"
+            },
+            {
+                "name": "Gerry McAuley",
+                "profile_url": "https://www.linkedin.com/in/gmcauley",
+                "comment": "Sarah Jandu this looks right up your street"
+            },
+            {
+                "name": "J\u00e9r\u00f4me Tabouis \ud83e\udde9",
+                "profile_url": "https://www.linkedin.com/in/jerome-tabouis",
+                "comment": "Agree 100%, Kyle Poyar ! MQLs are yesterday's news, focus on ICP metrics instead."
+            },
+            {
+                "name": "Vytas Dargis",
+                "profile_url": "https://www.linkedin.com/in/vytas-dargis",
+                "comment": "Lautaro Scolpatti to have a look"
+            },
+            {
+                "name": "Simon Laurino",
+                "profile_url": "https://www.linkedin.com/in/simon-laurino-139297b5",
+                "comment": "Vincent Bonjean"
+            },
+            {
+                "name": "Lucas Godoy",
+                "profile_url": "https://www.linkedin.com/in/lgodoy",
+                "comment": "Gustavo Vedotti"
+            }
+        ]
+    }
+]
